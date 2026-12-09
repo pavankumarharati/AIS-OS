@@ -1,0 +1,16 @@
+AI OS - START HERE
+
+1. Extract this ZIP to a new folder on your computer. Keep every file and folder together, including the hidden .agents and .claude folders.
+2. Open the extracted AIS-OS folder (the one containing README.md, AGENTS.md and CLAUDE.md) as a project in Codex or Claude Code.
+3. In Claude Code, run /onboard. In Codex, type $ and select onboard, or ask: Use the onboard skill to help me set up my AI OS.
+4. Answer the seven setup questions. Have one or two real writing samples and your priorities ready.
+5. Ask: Based on my priorities, what should I focus on this week?
+
+Use /grill-me (Claude Code) or $grill-me (Codex) to add context. Use audit after a week, then level-up to improve one useful thing. The optional 3d-brain needs Node.js 22 or newer.
+
+If skills do not appear, check that you opened the extracted folder rather than the ZIP, that .agents and .claude are present, then restart your coding agent.
+App connections and scheduled automations are separate setup steps. The template is free; coding-agent use may incur costs. Keep your personalized files private.
+
+Original template: https://github.com/nateherkai/AIS-OS
+Source revision: ce9cb93a1145da5daba84ea37208ec35fd03606e
+MIT License, copyright 2026 Nate Herk. Original license and framework attributions retained.
